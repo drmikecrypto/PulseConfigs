@@ -15,18 +15,6 @@ proxies:
   udp: true
   servername: sg-vm.5577472.xyz
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | cb1719
-  type: vmess
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | a858c0
   type: vmess
   server: www.shopify.com
@@ -92,7 +80,6 @@ proxy-groups:
   type: select
   proxies:
   - VMESS | @PulseConfigs | 77cc1e
-  - VMESS | @PulseConfigs | cb1719
   - VMESS | @PulseConfigs | a858c0
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a778a0
