@@ -3,29 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: VMESS | @PulseConfigs | 77cc1e
+- name: VMESS | @PulseConfigs | 200df3
   type: vmess
-  server: sg-vm.5577472.xyz
+  server: avgobeat.org
   port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   alterId: 0
   cipher: auto
   network: ws
   tls: true
   udp: true
-  servername: sg-vm.5577472.xyz
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | ff7643
-  type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  servername: avgobeat.org
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | a858c0
   type: vmess
@@ -87,16 +75,25 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: TROJAN | @PulseConfigs | 237d52
+  type: trojan
+  server: gta.xelviro.ir
+  port: 2087
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  network: ws
+  sni: gtavi.xelviro.ir
+  udp: true
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VMESS | @PulseConfigs | 77cc1e
-  - VMESS | @PulseConfigs | ff7643
+  - VMESS | @PulseConfigs | 200df3
   - VMESS | @PulseConfigs | a858c0
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a778a0
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | 846f84
+  - TROJAN | @PulseConfigs | 237d52
 rules:
 - MATCH,PROXY

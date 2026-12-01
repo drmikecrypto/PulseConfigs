@@ -13,15 +13,15 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 77cc1e",
-      "server": "sg-vm.5577472.xyz",
+      "tag": "VMESS | @PulseConfigs | 200df3",
+      "server": "avgobeat.org",
       "server_port": 443,
-      "uuid": "367d1b1c-65b0-4b6c-a969-6eabc66e5824",
+      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "sg-vm.5577472.xyz",
+        "server_name": "avgobeat.org",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -30,34 +30,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/vmess-argo",
+        "path": "/linkvws",
         "headers": {
-          "Host": "sg-vm.5577472.xyz"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | ff7643",
-      "server": "47.86.90.31",
-      "server_port": 443,
-      "uuid": "234a8041-2b4d-44a3-a8d8-523cbfd58dc4",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "bywxdhirqkjj8xaz.v.3dns.vip",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws-vmess",
-        "headers": {
-          "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
+          "Host": "avgobeat.org"
         }
       }
     },
@@ -187,16 +162,28 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "TROJAN | @PulseConfigs | 237d52",
+      "server": "gta.xelviro.ir",
+      "server_port": 2087,
+      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+      "tls": {
+        "enabled": true,
+        "server_name": "gtavi.xelviro.ir",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "VMESS | @PulseConfigs | 77cc1e",
-        "VMESS | @PulseConfigs | ff7643",
+        "VMESS | @PulseConfigs | 200df3",
         "VMESS | @PulseConfigs | a858c0",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | a778a0",
         "VMESS | @PulseConfigs | a5f50f",
-        "VMESS | @PulseConfigs | 846f84"
+        "VMESS | @PulseConfigs | 846f84",
+        "TROJAN | @PulseConfigs | 237d52"
       ]
     }
   ]
