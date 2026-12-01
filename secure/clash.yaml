@@ -75,15 +75,6 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: TROJAN | @PulseConfigs | 237d52
-  type: trojan
-  server: gta.xelviro.ir
-  port: 2087
-  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
-  network: ws
-  sni: gtavi.xelviro.ir
-  udp: true
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXY
   type: select
@@ -94,6 +85,5 @@ proxy-groups:
   - VMESS | @PulseConfigs | a778a0
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | 846f84
-  - TROJAN | @PulseConfigs | 237d52
 rules:
 - MATCH,PROXY

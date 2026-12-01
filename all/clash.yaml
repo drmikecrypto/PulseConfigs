@@ -40984,6 +40984,35 @@ proxies:
     public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
     short-id: 449f801b009f33f4
   servername: e293c7t.us6.h1clayd.click
+- name: REALITY | @PulseConfigs | 18bf3a
+  type: vless
+  server: 172.81.96.4
+  port: 443
+  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  servername: www.17173.com
+- name: VLESS | @PulseConfigs | 2f7438
+  type: vless
+  server: 172.66.0.118
+  port: 443
+  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
+  network: ws
+  tls: true
+  udp: true
+  flow: ''
+  client-fingerprint: chrome
+  servername: mao.kipfelmao.de5.net
+  ws-opts:
+    path: /api/v1/guests/profiles/5de14443985f/
+    headers:
+      Host: mao.kipfelmao.de5.net
 - name: REALITY | @PulseConfigs | 582937
   type: vless
   server: 178.248.236.229
@@ -40993,25 +41022,22 @@ proxies:
   tls: true
   udp: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: safari
   reality-opts:
     public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
     short-id: d05a120d3506d2cc
   servername: 144.hexdey.com
-- name: REALITY | @PulseConfigs | fafbb3
+- name: VLESS | @PulseConfigs | e65f20
   type: vless
-  server: 82.202.139.118
+  server: 2.29.221.253
   port: 443
-  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+  uuid: 51b1595c-a1d1-4b11-b2de-535a72e04b12
   network: tcp
-  tls: true
+  tls: false
   udp: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  servername: fi2.stich.my
+  flow: ''
+  client-fingerprint: chrome
+  servername: play.google.com
 - name: REALITY | @PulseConfigs | c89932
   type: vless
   server: 217.60.57.76
@@ -41021,23 +41047,11 @@ proxies:
   tls: true
   udp: true
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
     public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
     short-id: c41e35299956dfb4
   servername: glyphs.larchstatic.com
-- name: VMESS | @PulseConfigs | 50fee7
-  type: vmess
-  server: 172.245.106.236
-  port: 23567
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  udp: true
-  servername: down-cdn.dingtalk.com
-  skip-cert-verify: false
 - name: SHADOWSOCKS | @PulseConfigs | 2fa7ca
   type: ss
   server: 136.176.66.193
@@ -143131,21 +143145,6 @@ proxies:
     path: /07n1q4ys4Pwba7qM
     headers:
       Host: sANDWOrm.pAGEs.DeV
-- name: VLESS | @PulseConfigs | 2f7438
-  type: vless
-  server: 172.66.0.118
-  port: 443
-  uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
-  network: ws
-  tls: true
-  udp: true
-  flow: ''
-  client-fingerprint: chrome
-  servername: mao.kipfelmao.de5.net
-  ws-opts:
-    path: /api/v1/guests/profiles/5de14443985f/
-    headers:
-      Host: mao.kipfelmao.de5.net
 - name: VLESS | @PulseConfigs | 07fd7e
   type: vless
   server: 172.64.144.243
@@ -211829,6 +211828,20 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: firefox
   servername: fasile.karzino-connected.com
+- name: REALITY | @PulseConfigs | fafbb3
+  type: vless
+  server: 82.202.139.118
+  port: 443
+  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
+    short-id: 305321c34191f1f3
+  servername: fi2.stich.my
 - name: VLESS | @PulseConfigs | fcb7e1
   type: vless
   server: 45.135.235.255
@@ -353263,20 +353276,6 @@ proxies:
   flow: xtls-rprx-vision
   client-fingerprint: chrome
   servername: www.ebay.com
-- name: REALITY | @PulseConfigs | 18bf3a
-  type: vless
-  server: 172.81.96.4
-  port: 443
-  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
 - name: REALITY | @PulseConfigs | 6f9c20
   type: vless
   server: aws-link2.lxyun.xyz
@@ -381782,10 +381781,11 @@ proxy-groups:
   - VMESS | @PulseConfigs | 80ed1c
   - VMESS | @PulseConfigs | 368d87
   - REALITY | @PulseConfigs | 39d018
+  - REALITY | @PulseConfigs | 18bf3a
+  - VLESS | @PulseConfigs | 2f7438
   - REALITY | @PulseConfigs | 582937
-  - REALITY | @PulseConfigs | fafbb3
+  - VLESS | @PulseConfigs | e65f20
   - REALITY | @PulseConfigs | c89932
-  - VMESS | @PulseConfigs | 50fee7
   - SHADOWSOCKS | @PulseConfigs | 2fa7ca
   - SHADOWSOCKS | @PulseConfigs | a94d8b
   - VMESS | @PulseConfigs | 191cda
@@ -389259,7 +389259,6 @@ proxy-groups:
   - VLESS | @PulseConfigs | 9642f3
   - VLESS | @PulseConfigs | 59b7f1
   - VLESS | @PulseConfigs | 10bf4b
-  - VLESS | @PulseConfigs | 2f7438
   - VLESS | @PulseConfigs | 07fd7e
   - VLESS | @PulseConfigs | 14a33d
   - VLESS | @PulseConfigs | 02e234
@@ -393900,6 +393899,7 @@ proxy-groups:
   - REALITY | @PulseConfigs | 22d5b3
   - REALITY | @PulseConfigs | 3da9d9
   - VISION | @PulseConfigs | 445b23
+  - REALITY | @PulseConfigs | fafbb3
   - VLESS | @PulseConfigs | fcb7e1
   - VLESS | @PulseConfigs | 31836d
   - VLESS | @PulseConfigs | 7147c4
@@ -403831,7 +403831,6 @@ proxy-groups:
   - REALITY | @PulseConfigs | 7ac1be
   - REALITY | @PulseConfigs | ff1949
   - VISION | @PulseConfigs | d5cac7
-  - REALITY | @PulseConfigs | 18bf3a
   - REALITY | @PulseConfigs | 6f9c20
   - VLESS | @PulseConfigs | 658e75
   - VLESS | @PulseConfigs | 4c27db
