@@ -38,6 +38,31 @@
     },
     {
       "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | ff7643",
+      "server": "47.86.90.31",
+      "server_port": 443,
+      "uuid": "234a8041-2b4d-44a3-a8d8-523cbfd58dc4",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "bywxdhirqkjj8xaz.v.3dns.vip",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws-vmess",
+        "headers": {
+          "Host": "bywxdhirqkjj8xaz.v.3dns.vip"
+        }
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "VMESS | @PulseConfigs | a858c0",
       "server": "www.shopify.com",
       "server_port": 443,
@@ -166,6 +191,7 @@
       "tag": "proxy",
       "outbounds": [
         "VMESS | @PulseConfigs | 200df3",
+        "VMESS | @PulseConfigs | ff7643",
         "VMESS | @PulseConfigs | a858c0",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | a778a0",

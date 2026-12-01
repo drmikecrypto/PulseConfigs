@@ -15,6 +15,18 @@ proxies:
   udp: true
   servername: avgobeat.org
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | ff7643
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | a858c0
   type: vmess
   server: www.shopify.com
@@ -80,6 +92,7 @@ proxy-groups:
   type: select
   proxies:
   - VMESS | @PulseConfigs | 200df3
+  - VMESS | @PulseConfigs | ff7643
   - VMESS | @PulseConfigs | a858c0
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a778a0
