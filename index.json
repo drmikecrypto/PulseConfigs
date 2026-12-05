@@ -1,27 +1,29 @@
 {
   "project": "PulseConfigs",
   "version": 2,
-  "generated_at": "2026-12-05T13:55:23Z",
+  "generated_at": "2026-12-05T21:53:20Z",
   "update_interval_minutes": 15,
   "owner_repo": "drmikecrypto/PulseConfigs",
   "counts": {
-    "all": 29254,
-    "verified": 127,
+    "all": 28804,
+    "verified": 133,
     "fast": 0,
-    "secure": 5,
+    "secure": 8,
     "top100": 100,
     "top5": 5,
     "top5_speed": 5,
     "top5_iran": 5,
-    "reality": 2543,
-    "vision": 2422,
+    "reality": 2499,
+    "vision": 2387,
     "by_protocol": {
-      "shadowsocks": 2522,
-      "vmess": 1816,
-      "trojan": 2655,
-      "hysteria2": 78,
-      "vless": 22176,
+      "shadowsocks": 2664,
+      "trojan": 2129,
+      "vmess": 1762,
+      "hysteria2": 85,
+      "vless": 22155,
+      "socks": 1,
       "anytls": 4,
+      "wireguard": 1,
       "tuic": 3
     }
   },
@@ -142,6 +144,18 @@
         "path": "protocols/shadowsocks_base64.txt",
         "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/shadowsocks_base64.txt"
       },
+      "socks": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/socks.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/socks.txt",
+        "path": "protocols/socks.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/socks.txt"
+      },
+      "socks_base64": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/socks_base64.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/socks_base64.txt",
+        "path": "protocols/socks_base64.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/socks_base64.txt"
+      },
       "hysteria2": {
         "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/hysteria2.txt",
         "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/hysteria2.txt",
@@ -165,6 +179,18 @@
         "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/tuic_base64.txt",
         "path": "protocols/tuic_base64.txt",
         "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/tuic_base64.txt"
+      },
+      "wireguard": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/wireguard.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/wireguard.txt",
+        "path": "protocols/wireguard.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/wireguard.txt"
+      },
+      "wireguard_base64": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/wireguard_base64.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/wireguard_base64.txt",
+        "path": "protocols/wireguard_base64.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/wireguard_base64.txt"
       },
       "anytls": {
         "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/anytls.txt",
@@ -244,10 +270,14 @@
       "trojan_base64": "protocols/trojan_base64.txt",
       "shadowsocks": "protocols/shadowsocks.txt",
       "shadowsocks_base64": "protocols/shadowsocks_base64.txt",
+      "socks": "protocols/socks.txt",
+      "socks_base64": "protocols/socks_base64.txt",
       "hysteria2": "protocols/hysteria2.txt",
       "hysteria2_base64": "protocols/hysteria2_base64.txt",
       "tuic": "protocols/tuic.txt",
       "tuic_base64": "protocols/tuic_base64.txt",
+      "wireguard": "protocols/wireguard.txt",
+      "wireguard_base64": "protocols/wireguard_base64.txt",
       "anytls": "protocols/anytls.txt",
       "anytls_base64": "protocols/anytls_base64.txt"
     },
