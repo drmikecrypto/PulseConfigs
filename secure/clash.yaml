@@ -27,18 +27,6 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 882e74
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
   server: 188.114.99.137
@@ -81,7 +69,6 @@ proxy-groups:
   proxies:
   - VMESS | @PulseConfigs | 846f84
   - VMESS | @PulseConfigs | a858c0
-  - VMESS | @PulseConfigs | 882e74
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | a778a0
