@@ -12,6 +12,18 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | ff7643
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | a858c0
   type: vmess
   server: www.shopify.com
@@ -60,6 +72,36 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: TROJAN | @PulseConfigs | 41b903
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  network: ws
+  sni: jiangjc.pages.dev
+  udp: true
+  skip-cert-verify: false
+- name: TROJAN | @PulseConfigs | 363a2a
+  type: trojan
+  server: 104.21.79.17
+  port: 443
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  network: ws
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  udp: true
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | af1a3a
+  type: vmess
+  server: 204.12.225.226
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: avgobeat.org
+  skip-cert-verify: false
 - name: TROJAN | @PulseConfigs | 60ca04
   type: trojan
   server: 23.227.38.99
@@ -90,17 +132,34 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 882e74
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - TROJAN | @PulseConfigs | c937e9
+  - VMESS | @PulseConfigs | ff7643
   - VMESS | @PulseConfigs | a858c0
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a778a0
   - VMESS | @PulseConfigs | a5f50f
+  - TROJAN | @PulseConfigs | 41b903
+  - TROJAN | @PulseConfigs | 363a2a
+  - VMESS | @PulseConfigs | af1a3a
   - TROJAN | @PulseConfigs | 60ca04
   - TROJAN | @PulseConfigs | 5f4840
   - VMESS | @PulseConfigs | 846f84
+  - VMESS | @PulseConfigs | 882e74
 rules:
 - MATCH,PROXY
