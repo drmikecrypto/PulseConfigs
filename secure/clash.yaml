@@ -3,42 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: VMESS | @PulseConfigs | d14389
-  type: vmess
-  server: vlesse.fsonwon.tech
-  port: 443
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: vlesse.fsonwon.tech
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | cc08c5
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 200df3
-  type: vmess
-  server: avgobeat.org
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: avgobeat.org
-  skip-cert-verify: false
 - name: TROJAN | @PulseConfigs | c937e9
   type: trojan
   server: sclass-c2.catcat321.com
@@ -47,30 +11,6 @@ proxies:
   network: tcp
   sni: hk.catxstar.com
   udp: true
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 19c463
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | ff7643
-  type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | a858c0
   type: vmess
@@ -132,29 +72,29 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 2617d0
+- name: VMESS | @PulseConfigs | bf3f82
   type: vmess
-  server: 104.21.57.84
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | cb1719
-  type: vmess
-  server: 104.27.0.1
+  server: uk01a.anyco.vip
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
   alterId: 0
   cipher: auto
   network: ws
   tls: true
   udp: true
-  servername: vmess.lbw666.dpdns.org
+  servername: uk01a.anyco.vip
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | c71d5f
+  type: vmess
+  server: 172.67.137.158
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: nomino.11hi8itbaf.workers.dev
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | ca6b7c
   type: vmess
@@ -172,19 +112,14 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VMESS | @PulseConfigs | d14389
-  - VMESS | @PulseConfigs | cc08c5
-  - VMESS | @PulseConfigs | 200df3
   - TROJAN | @PulseConfigs | c937e9
-  - VMESS | @PulseConfigs | 19c463
-  - VMESS | @PulseConfigs | ff7643
   - VMESS | @PulseConfigs | a858c0
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a778a0
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | 846f84
-  - VMESS | @PulseConfigs | 2617d0
-  - VMESS | @PulseConfigs | cb1719
+  - VMESS | @PulseConfigs | bf3f82
+  - VMESS | @PulseConfigs | c71d5f
   - VMESS | @PulseConfigs | ca6b7c
 rules:
 - MATCH,PROXY
