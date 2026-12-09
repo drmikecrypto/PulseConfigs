@@ -25,31 +25,6 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | a858c0",
-      "server": "www.shopify.com",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 6a1441",
       "server": "188.114.99.137",
       "server_port": 443,
@@ -75,8 +50,8 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | a778a0",
-      "server": "104.18.42.163",
+      "tag": "VMESS | @PulseConfigs | ca6b7c",
+      "server": "199.181.197.1",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
       "security": "auto",
@@ -150,58 +125,8 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | bf3f82",
-      "server": "uk01a.anyco.vip",
-      "server_port": 443,
-      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "uk01a.anyco.vip",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ccLS/fsldse_192.m3u8",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | c71d5f",
-      "server": "172.67.137.158",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "nomino.11hi8itbaf.workers.dev",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/guanwang.awsno.com/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "nomino.11hi8itbaf.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | ca6b7c",
-      "server": "199.181.197.1",
+      "tag": "VMESS | @PulseConfigs | a778a0",
+      "server": "104.18.42.163",
       "server_port": 443,
       "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
       "security": "auto",
@@ -228,14 +153,11 @@
       "tag": "proxy",
       "outbounds": [
         "TROJAN | @PulseConfigs | c937e9",
-        "VMESS | @PulseConfigs | a858c0",
         "VMESS | @PulseConfigs | 6a1441",
-        "VMESS | @PulseConfigs | a778a0",
+        "VMESS | @PulseConfigs | ca6b7c",
         "VMESS | @PulseConfigs | a5f50f",
         "VMESS | @PulseConfigs | 846f84",
-        "VMESS | @PulseConfigs | bf3f82",
-        "VMESS | @PulseConfigs | c71d5f",
-        "VMESS | @PulseConfigs | ca6b7c"
+        "VMESS | @PulseConfigs | a778a0"
       ]
     }
   ]

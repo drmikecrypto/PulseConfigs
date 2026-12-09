@@ -12,18 +12,6 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | a858c0
-  type: vmess
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
   server: 188.114.99.137
@@ -36,9 +24,9 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | a778a0
+- name: VMESS | @PulseConfigs | ca6b7c
   type: vmess
-  server: 104.18.42.163
+  server: 199.181.197.1
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -72,33 +60,9 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | bf3f82
+- name: VMESS | @PulseConfigs | a778a0
   type: vmess
-  server: uk01a.anyco.vip
-  port: 443
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: uk01a.anyco.vip
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | c71d5f
-  type: vmess
-  server: 172.67.137.158
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: nomino.11hi8itbaf.workers.dev
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | ca6b7c
-  type: vmess
-  server: 199.181.197.1
+  server: 104.18.42.163
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -113,13 +77,10 @@ proxy-groups:
   type: select
   proxies:
   - TROJAN | @PulseConfigs | c937e9
-  - VMESS | @PulseConfigs | a858c0
   - VMESS | @PulseConfigs | 6a1441
-  - VMESS | @PulseConfigs | a778a0
+  - VMESS | @PulseConfigs | ca6b7c
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | 846f84
-  - VMESS | @PulseConfigs | bf3f82
-  - VMESS | @PulseConfigs | c71d5f
-  - VMESS | @PulseConfigs | ca6b7c
+  - VMESS | @PulseConfigs | a778a0
 rules:
 - MATCH,PROXY
