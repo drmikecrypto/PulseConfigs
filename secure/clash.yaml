@@ -12,6 +12,30 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | cc08c5
+  type: vmess
+  server: 141.193.213.21
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 19c463
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
   server: 188.114.99.137
@@ -77,6 +101,8 @@ proxy-groups:
   type: select
   proxies:
   - TROJAN | @PulseConfigs | c937e9
+  - VMESS | @PulseConfigs | cc08c5
+  - VMESS | @PulseConfigs | 19c463
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | ca6b7c
   - VMESS | @PulseConfigs | a5f50f
