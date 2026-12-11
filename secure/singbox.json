@@ -13,31 +13,6 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | a45031",
-      "server": "news.zoom.us",
-      "server_port": 8443,
-      "uuid": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "matrix.phonicsindia.mobi",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "matrix.phonicsindia.mobi"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "VMESS | @PulseConfigs | cc08c5",
       "server": "141.193.213.21",
       "server_port": 8443,
@@ -63,8 +38,33 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 19c463",
-      "server": "141.193.213.20",
+      "tag": "VMESS | @PulseConfigs | 7a573f",
+      "server": "169.197.141.159",
+      "server_port": 443,
+      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "avgobeat.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/linkvws",
+        "headers": {
+          "Host": "avgobeat.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | a45031",
+      "server": "news.zoom.us",
       "server_port": 8443,
       "uuid": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
       "security": "auto",
@@ -96,6 +96,31 @@
         "enabled": true,
         "server_name": "hk.catxstar.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 19c463",
+      "server": "141.193.213.20",
+      "server_port": 8443,
+      "uuid": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "matrix.phonicsindia.mobi",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "matrix.phonicsindia.mobi"
+        }
       }
     },
     {
@@ -252,10 +277,11 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "VMESS | @PulseConfigs | a45031",
         "VMESS | @PulseConfigs | cc08c5",
-        "VMESS | @PulseConfigs | 19c463",
+        "VMESS | @PulseConfigs | 7a573f",
+        "VMESS | @PulseConfigs | a45031",
         "TROJAN | @PulseConfigs | c937e9",
+        "VMESS | @PulseConfigs | 19c463",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | a5f50f",
         "VMESS | @PulseConfigs | 846f84",

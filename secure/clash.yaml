@@ -3,18 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: VMESS | @PulseConfigs | a45031
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | cc08c5
   type: vmess
   server: 141.193.213.21
@@ -27,9 +15,21 @@ proxies:
   udp: true
   servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 19c463
+- name: VMESS | @PulseConfigs | 7a573f
   type: vmess
-  server: 141.193.213.20
+  server: 169.197.141.159
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: avgobeat.org
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | a45031
+  type: vmess
+  server: news.zoom.us
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
   alterId: 0
@@ -47,6 +47,18 @@ proxies:
   network: tcp
   sni: hk.catxstar.com
   udp: true
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 19c463
+  type: vmess
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: matrix.phonicsindia.mobi
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
@@ -124,10 +136,11 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VMESS | @PulseConfigs | a45031
   - VMESS | @PulseConfigs | cc08c5
-  - VMESS | @PulseConfigs | 19c463
+  - VMESS | @PulseConfigs | 7a573f
+  - VMESS | @PulseConfigs | a45031
   - TROJAN | @PulseConfigs | c937e9
+  - VMESS | @PulseConfigs | 19c463
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | 846f84
