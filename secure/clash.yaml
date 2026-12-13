@@ -12,75 +12,6 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 19c463
-  type: vmess
-  server: 141.193.213.20
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | cc08c5
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 358141
-  type: vmess
-  server: 104.21.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 11f797
-  type: vmess
-  server: 104.27.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | a45031
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-- name: TROJAN | @PulseConfigs | 41b903
-  type: trojan
-  server: www.wto.org
-  port: 8443
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  network: ws
-  sni: jiangjc.pages.dev
-  udp: true
-  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | a5f50f
   type: vmess
   server: 172.64.145.93
@@ -117,9 +48,9 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 015026
+- name: VMESS | @PulseConfigs | ca6b7c
   type: vmess
-  server: 172.66.0.1
+  server: 199.181.197.1
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -129,9 +60,9 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
-- name: VMESS | @PulseConfigs | ca6b7c
+- name: VMESS | @PulseConfigs | 015026
   type: vmess
-  server: 199.181.197.1
+  server: 172.66.0.1
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -158,17 +89,11 @@ proxy-groups:
   type: select
   proxies:
   - TROJAN | @PulseConfigs | c937e9
-  - VMESS | @PulseConfigs | 19c463
-  - VMESS | @PulseConfigs | cc08c5
-  - VMESS | @PulseConfigs | 358141
-  - VMESS | @PulseConfigs | 11f797
-  - VMESS | @PulseConfigs | a45031
-  - TROJAN | @PulseConfigs | 41b903
   - VMESS | @PulseConfigs | a5f50f
   - VMESS | @PulseConfigs | 846f84
   - VMESS | @PulseConfigs | 6a1441
-  - VMESS | @PulseConfigs | 015026
   - VMESS | @PulseConfigs | ca6b7c
+  - VMESS | @PulseConfigs | 015026
   - VMESS | @PulseConfigs | a778a0
 rules:
 - MATCH,PROXY
