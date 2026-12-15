@@ -101,8 +101,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "SHADOWSOCKS | @PulseConfigs | 20ae94",
-      "server": "82.38.31.208",
+      "tag": "SHADOWSOCKS | @PulseConfigs | f56687",
+      "server": "82.38.31.217",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -157,6 +157,14 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 2d35f5",
+      "server": "82.38.31.210",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | c4b7b0",
       "server": "82.38.31.180",
       "server_port": 8080,
@@ -199,6 +207,14 @@
       "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 58df4c",
       "server": "82.38.31.190",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | f87f57",
+      "server": "82.38.31.216",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
@@ -410,14 +426,6 @@
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "SHADOWSOCKS | @PulseConfigs | 0dd1f0",
-      "server": "193.29.139.147",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ"
     },
     {
       "type": "shadowsocks",
@@ -645,14 +653,6 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "SHADOWSOCKS | @PulseConfigs | 89e811",
-      "server": "38.91.100.39",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 9be4f8",
       "server": "167.17.64.22",
       "server_port": 19999,
@@ -781,14 +781,6 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "SHADOWSOCKS | @PulseConfigs | 73d5d5",
-      "server": "167.17.64.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | cc02bf",
       "server": "178.83.185.156",
       "server_port": 8080,
@@ -802,31 +794,6 @@
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A"
-    },
-    {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 57466d",
-      "server": "83.147.19.242",
-      "server_port": 8448,
-      "uuid": "ec23abba-e6ae-395a-8986-2bd39a377a78",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "google.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/xray/vmess",
-        "headers": {
-          "Host": "google.com"
-        }
-      }
     },
     {
       "type": "shadowsocks",
@@ -883,6 +850,39 @@
       "server_port": 8388,
       "method": "chacha20-ietf-poly1305",
       "password": "NcAXc0UZI6yQJE1p8QmOv8"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 53137a",
+      "server": "38.114.120.221",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 3f9a0d",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "3h-kazakhstan1.09vpn.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -966,6 +966,14 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 442991",
+      "server": "51.222.12.127",
+      "server_port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | c6a5e2",
       "server": "84.247.155.196",
       "server_port": 80,
@@ -998,14 +1006,6 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "SHADOWSOCKS | @PulseConfigs | f21693",
-      "server": "51.79.85.185",
-      "server_port": 8118,
-      "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 5b67b5",
       "server": "5.188.181.201",
       "server_port": 9040,
@@ -1014,11 +1014,35 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | db7a88",
+      "server": "5.188.181.201",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 4ddf7c",
       "server": "82.38.31.219",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | af0288",
+      "server": "5.188.181.201",
+      "server_port": 9005,
+      "method": "aes-256-cfb",
+      "password": "ZET59LF6DvCC8KVt"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 258eed",
+      "server": "15.204.247.124",
+      "server_port": 2375,
+      "method": "aes-256-gcm",
+      "password": "faBAoD54k87UJG7"
     },
     {
       "type": "shadowsocks",
@@ -1046,11 +1070,27 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 3e248d",
+      "server": "82.38.31.199",
+      "server_port": 8080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 781bfb",
       "server": "82.38.31.218",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | fbc909",
+      "server": "5.188.181.201",
+      "server_port": 9041,
+      "method": "aes-256-cfb",
+      "password": "U6qnYRhfyDmn8sgn"
     },
     {
       "type": "vmess",
@@ -1098,6 +1138,31 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 706357",
+      "server": "104.18.37.116",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | fc8b06",
       "server": "84.247.155.196",
@@ -1139,6 +1204,39 @@
       "password": "eDfN7SODQceIOmIAbtJJtK"
     },
     {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 358141",
+      "server": "104.21.0.1",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | a43ed7",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
       "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 898b0a",
       "server": "23.230.52.119",
@@ -1153,6 +1251,22 @@
       "server_port": 53758,
       "method": "aes-128-gcm",
       "password": "Bwlqh7GcFB"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 2afa1c",
+      "server": "141.98.101.182",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | e8d097",
+      "server": "141.98.101.179",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
     },
     {
       "type": "vmess",
@@ -1181,6 +1295,14 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 70d645",
+      "server": "156.67.120.205",
+      "server_port": 51628,
+      "method": "chacha20-ietf-poly1305",
+      "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | aa5228",
       "server": "82.38.31.35",
       "server_port": 8080,
@@ -1197,11 +1319,59 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 046f68",
+      "server": "5.188.181.201",
+      "server_port": 9025,
+      "method": "aes-256-cfb",
+      "password": "XPtzA9sCug3SPR4c"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 42034b",
+      "server": "15.204.247.206",
+      "server_port": 4444,
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | d4194e",
+      "server": "5.188.181.201",
+      "server_port": 9014,
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 83e1f5",
       "server": "5.188.181.201",
       "server_port": 9054,
       "method": "aes-256-cfb",
       "password": "VcFuyXvND2yQWSFY"
+    },
+    {
+      "type": "trojan",
+      "tag": "TROJAN | @PulseConfigs | 41b903",
+      "server": "www.wto.org",
+      "server_port": 8443,
+      "password": "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f",
+      "tls": {
+        "enabled": true,
+        "server_name": "jiangjc.pages.dev",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "TROJAN | @PulseConfigs | 87ea08",
+      "server": "159.69.25.32",
+      "server_port": 2053,
+      "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+      "tls": {
+        "enabled": true,
+        "server_name": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
+        "insecure": false
+      }
     },
     {
       "type": "vmess",
@@ -1254,12 +1424,70 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | d524a5",
+      "server": "104.18.0.1",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 64,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 5662ed",
+      "server": "172.67.167.78",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
       "tag": "SHADOWSOCKS | @PulseConfigs | 86f90d",
       "server": "137.184.174.93",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "SHADOWSOCKS | @PulseConfigs | 6dbaf5",
+      "server": "5.188.181.201",
+      "server_port": 9037,
+      "method": "aes-256-cfb",
+      "password": "TN2YqghxeFDKZfLU"
     },
     {
       "type": "vmess",
@@ -1376,19 +1604,21 @@
         "SHADOWSOCKS | @PulseConfigs | 3a8ebb",
         "SHADOWSOCKS | @PulseConfigs | 1bcfd1",
         "SHADOWSOCKS | @PulseConfigs | d4ecbb",
-        "SHADOWSOCKS | @PulseConfigs | 20ae94",
+        "SHADOWSOCKS | @PulseConfigs | f56687",
         "SHADOWSOCKS | @PulseConfigs | 995311",
         "SHADOWSOCKS | @PulseConfigs | c1b23c",
         "SHADOWSOCKS | @PulseConfigs | 7a57fa",
         "SHADOWSOCKS | @PulseConfigs | 114f95",
         "SHADOWSOCKS | @PulseConfigs | 9f729f",
         "SHADOWSOCKS | @PulseConfigs | 090aee",
+        "SHADOWSOCKS | @PulseConfigs | 2d35f5",
         "SHADOWSOCKS | @PulseConfigs | c4b7b0",
         "SHADOWSOCKS | @PulseConfigs | 68c2f3",
         "SHADOWSOCKS | @PulseConfigs | 6ead41",
         "SHADOWSOCKS | @PulseConfigs | 37a55b",
         "SHADOWSOCKS | @PulseConfigs | dce06d",
         "SHADOWSOCKS | @PulseConfigs | 58df4c",
+        "SHADOWSOCKS | @PulseConfigs | f87f57",
         "SHADOWSOCKS | @PulseConfigs | 83767a",
         "SHADOWSOCKS | @PulseConfigs | 03566c",
         "SHADOWSOCKS | @PulseConfigs | 73b96a",
@@ -1415,7 +1645,6 @@
         "SHADOWSOCKS | @PulseConfigs | 527d78",
         "SHADOWSOCKS | @PulseConfigs | 9a6187",
         "SHADOWSOCKS | @PulseConfigs | 3d9907",
-        "SHADOWSOCKS | @PulseConfigs | 0dd1f0",
         "SHADOWSOCKS | @PulseConfigs | 72536d",
         "SHADOWSOCKS | @PulseConfigs | c6a8ce",
         "SHADOWSOCKS | @PulseConfigs | c226c2",
@@ -1444,7 +1673,6 @@
         "SHADOWSOCKS | @PulseConfigs | 09e350",
         "SHADOWSOCKS | @PulseConfigs | 24a7c7",
         "SHADOWSOCKS | @PulseConfigs | a24eb7",
-        "SHADOWSOCKS | @PulseConfigs | 89e811",
         "SHADOWSOCKS | @PulseConfigs | 9be4f8",
         "SHADOWSOCKS | @PulseConfigs | ca7ce0",
         "SHADOWSOCKS | @PulseConfigs | cb7123",
@@ -1461,10 +1689,8 @@
         "SHADOWSOCKS | @PulseConfigs | 39ec65",
         "SHADOWSOCKS | @PulseConfigs | f8e141",
         "SHADOWSOCKS | @PulseConfigs | 24699e",
-        "SHADOWSOCKS | @PulseConfigs | 73d5d5",
         "SHADOWSOCKS | @PulseConfigs | cc02bf",
         "SHADOWSOCKS | @PulseConfigs | c28f60",
-        "VMESS | @PulseConfigs | 57466d",
         "SHADOWSOCKS | @PulseConfigs | 9d2624",
         "SHADOWSOCKS | @PulseConfigs | bcfa17",
         "SHADOWSOCKS | @PulseConfigs | b6de67",
@@ -1472,6 +1698,8 @@
         "SHADOWSOCKS | @PulseConfigs | ea41a4",
         "SHADOWSOCKS | @PulseConfigs | 9dd65a",
         "SHADOWSOCKS | @PulseConfigs | 3ea816",
+        "SHADOWSOCKS | @PulseConfigs | 53137a",
+        "VMESS | @PulseConfigs | 3f9a0d",
         "SHADOWSOCKS | @PulseConfigs | e085bd",
         "SHADOWSOCKS | @PulseConfigs | 1e1334",
         "SHADOWSOCKS | @PulseConfigs | 27f49a",
@@ -1482,32 +1710,51 @@
         "SHADOWSOCKS | @PulseConfigs | 068624",
         "SHADOWSOCKS | @PulseConfigs | b3ab5f",
         "SHADOWSOCKS | @PulseConfigs | e5b6e8",
+        "SHADOWSOCKS | @PulseConfigs | 442991",
         "SHADOWSOCKS | @PulseConfigs | c6a5e2",
         "SHADOWSOCKS | @PulseConfigs | b27fde",
         "SHADOWSOCKS | @PulseConfigs | 9a97e9",
         "SHADOWSOCKS | @PulseConfigs | eac99e",
-        "SHADOWSOCKS | @PulseConfigs | f21693",
         "SHADOWSOCKS | @PulseConfigs | 5b67b5",
+        "SHADOWSOCKS | @PulseConfigs | db7a88",
         "SHADOWSOCKS | @PulseConfigs | 4ddf7c",
+        "SHADOWSOCKS | @PulseConfigs | af0288",
+        "SHADOWSOCKS | @PulseConfigs | 258eed",
         "SHADOWSOCKS | @PulseConfigs | 08f4f2",
         "SHADOWSOCKS | @PulseConfigs | fe4450",
         "SHADOWSOCKS | @PulseConfigs | 0817d5",
+        "SHADOWSOCKS | @PulseConfigs | 3e248d",
         "SHADOWSOCKS | @PulseConfigs | 781bfb",
+        "SHADOWSOCKS | @PulseConfigs | fbc909",
         "VMESS | @PulseConfigs | 19e9f6",
         "SHADOWSOCKS | @PulseConfigs | e6e7be",
         "TROJAN | @PulseConfigs | c937e9",
+        "VMESS | @PulseConfigs | 706357",
         "SHADOWSOCKS | @PulseConfigs | fc8b06",
         "VMESS | @PulseConfigs | 11f797",
         "SHADOWSOCKS | @PulseConfigs | ce6c47",
+        "VMESS | @PulseConfigs | 358141",
+        "SHADOWSOCKS | @PulseConfigs | a43ed7",
         "SHADOWSOCKS | @PulseConfigs | 898b0a",
         "SHADOWSOCKS | @PulseConfigs | 5eeef8",
+        "SHADOWSOCKS | @PulseConfigs | 2afa1c",
+        "SHADOWSOCKS | @PulseConfigs | e8d097",
         "VMESS | @PulseConfigs | b45faf",
+        "SHADOWSOCKS | @PulseConfigs | 70d645",
         "SHADOWSOCKS | @PulseConfigs | aa5228",
         "SHADOWSOCKS | @PulseConfigs | bdf6be",
+        "SHADOWSOCKS | @PulseConfigs | 046f68",
+        "SHADOWSOCKS | @PulseConfigs | 42034b",
+        "SHADOWSOCKS | @PulseConfigs | d4194e",
         "SHADOWSOCKS | @PulseConfigs | 83e1f5",
+        "TROJAN | @PulseConfigs | 41b903",
+        "TROJAN | @PulseConfigs | 87ea08",
         "VMESS | @PulseConfigs | a5f50f",
         "VMESS | @PulseConfigs | 846f84",
+        "VMESS | @PulseConfigs | d524a5",
+        "VMESS | @PulseConfigs | 5662ed",
         "SHADOWSOCKS | @PulseConfigs | 86f90d",
+        "SHADOWSOCKS | @PulseConfigs | 6dbaf5",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | ca6b7c",
         "VMESS | @PulseConfigs | 015026",
