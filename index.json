@@ -1,27 +1,28 @@
 {
   "project": "PulseConfigs",
   "version": 2,
-  "generated_at": "2026-12-16T10:13:21Z",
+  "generated_at": "2026-12-16T20:02:13Z",
   "update_interval_minutes": 15,
   "owner_repo": "drmikecrypto/PulseConfigs",
   "counts": {
-    "all": 29956,
-    "verified": 127,
+    "all": 30044,
+    "verified": 113,
     "fast": 0,
-    "secure": 4,
+    "secure": 3,
     "top100": 100,
     "top5": 5,
     "top5_speed": 5,
     "top5_iran": 5,
-    "reality": 2589,
-    "vision": 2473,
+    "reality": 2623,
+    "vision": 2499,
     "by_protocol": {
-      "shadowsocks": 2751,
-      "vmess": 1872,
-      "trojan": 1910,
-      "hysteria2": 76,
-      "vless": 23338,
+      "shadowsocks": 2785,
+      "vmess": 1905,
+      "trojan": 1908,
+      "hysteria2": 73,
+      "vless": 23363,
       "anytls": 4,
+      "wireguard": 1,
       "socks": 2,
       "tuic": 3
     }
@@ -179,6 +180,18 @@
         "path": "protocols/tuic_base64.txt",
         "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/tuic_base64.txt"
       },
+      "wireguard": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/wireguard.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/wireguard.txt",
+        "path": "protocols/wireguard.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/wireguard.txt"
+      },
+      "wireguard_base64": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/wireguard_base64.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/wireguard_base64.txt",
+        "path": "protocols/wireguard_base64.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/wireguard_base64.txt"
+      },
       "anytls": {
         "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/anytls.txt",
         "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/anytls.txt",
@@ -263,6 +276,8 @@
       "hysteria2_base64": "protocols/hysteria2_base64.txt",
       "tuic": "protocols/tuic.txt",
       "tuic_base64": "protocols/tuic_base64.txt",
+      "wireguard": "protocols/wireguard.txt",
+      "wireguard_base64": "protocols/wireguard_base64.txt",
       "anytls": "protocols/anytls.txt",
       "anytls_base64": "protocols/anytls_base64.txt"
     },
