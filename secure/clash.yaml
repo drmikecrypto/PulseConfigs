@@ -45,6 +45,18 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 8cb3f1
+  type: vmess
+  server: cf.090227.xyz
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
   server: 188.114.99.137
@@ -65,6 +77,7 @@ proxy-groups:
   - TROJAN | @PulseConfigs | c937e9
   - VMESS | @PulseConfigs | 11d785
   - VMESS | @PulseConfigs | 846f84
+  - VMESS | @PulseConfigs | 8cb3f1
   - VMESS | @PulseConfigs | 6a1441
 rules:
 - MATCH,PROXY
