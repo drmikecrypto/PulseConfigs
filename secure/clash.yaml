@@ -21,21 +21,12 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
-- name: TROJAN | @PulseConfigs | 87ea08
-  type: trojan
-  server: 159.69.25.32
-  port: 2053
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  network: ws
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  udp: true
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 11d785
+- name: VMESS | @PulseConfigs | 6a1441
   type: vmess
-  server: guanwang.awsno.com
+  server: 188.114.99.137
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 64
+  alterId: 0
   cipher: auto
   network: ws
   tls: true
@@ -45,30 +36,6 @@ proxies:
 - name: VMESS | @PulseConfigs | 846f84
   type: vmess
   server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 64
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: guanwang.awsno.com
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | d524a5
-  type: vmess
-  server: 104.18.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 64
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 6a1441
-  type: vmess
-  server: 188.114.99.137
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   alterId: 0
@@ -84,10 +51,7 @@ proxy-groups:
   proxies:
   - TROJAN | @PulseConfigs | d94eae
   - TROJAN | @PulseConfigs | c937e9
-  - TROJAN | @PulseConfigs | 87ea08
-  - VMESS | @PulseConfigs | 11d785
-  - VMESS | @PulseConfigs | 846f84
-  - VMESS | @PulseConfigs | d524a5
   - VMESS | @PulseConfigs | 6a1441
+  - VMESS | @PulseConfigs | 846f84
 rules:
 - MATCH,PROXY
