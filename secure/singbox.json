@@ -36,80 +36,6 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "TROJAN | @PulseConfigs | 41b903",
-      "server": "www.wto.org",
-      "server_port": 8443,
-      "password": "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f",
-      "tls": {
-        "enabled": true,
-        "server_name": "jiangjc.pages.dev",
-        "insecure": false
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "TROJAN | @PulseConfigs | 87ea08",
-      "server": "159.69.25.32",
-      "server_port": 2053,
-      "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
-      "tls": {
-        "enabled": true,
-        "server_name": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 11f797",
-      "server": "104.27.0.1",
-      "server_port": 8443,
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/lMnsZUN4/",
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 846f84",
-      "server": "172.67.190.164",
-      "server_port": 443,
-      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
-      "security": "auto",
-      "alter_id": 64,
-      "tls": {
-        "enabled": true,
-        "server_name": "guanwang.awsno.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/hls/cctv5phd.m3u8",
-        "headers": {
-          "Host": "guanwang.awsno.com"
-        }
-      }
-    },
-    {
       "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 6a1441",
       "server": "188.114.99.137",
@@ -136,15 +62,15 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | a22bb8",
-      "server": "172.66.0.1",
+      "tag": "VMESS | @PulseConfigs | 846f84",
+      "server": "172.67.190.164",
       "server_port": 443,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "uuid": "6a89a215-22bf-4bd7-9642-b95b2e09583a",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "vmess.lbw666.dpdns.org",
+        "server_name": "guanwang.awsno.com",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -153,9 +79,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/hls/cctv5phd.m3u8",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "guanwang.awsno.com"
         }
       }
     },
@@ -165,12 +91,8 @@
       "outbounds": [
         "TROJAN | @PulseConfigs | d94eae",
         "TROJAN | @PulseConfigs | c937e9",
-        "TROJAN | @PulseConfigs | 41b903",
-        "TROJAN | @PulseConfigs | 87ea08",
-        "VMESS | @PulseConfigs | 11f797",
-        "VMESS | @PulseConfigs | 846f84",
         "VMESS | @PulseConfigs | 6a1441",
-        "VMESS | @PulseConfigs | a22bb8"
+        "VMESS | @PulseConfigs | 846f84"
       ]
     }
   ]
