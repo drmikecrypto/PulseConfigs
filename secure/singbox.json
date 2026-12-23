@@ -36,6 +36,18 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "TROJAN | @PulseConfigs | 41b903",
+      "server": "www.wto.org",
+      "server_port": 8443,
+      "password": "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f",
+      "tls": {
+        "enabled": true,
+        "server_name": "jiangjc.pages.dev",
+        "insecure": false
+      }
+    },
+    {
       "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 6a1441",
       "server": "188.114.99.137",
@@ -111,14 +123,41 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 882e74",
+      "server": "104.17.77.77",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
         "TROJAN | @PulseConfigs | d94eae",
         "TROJAN | @PulseConfigs | c937e9",
+        "TROJAN | @PulseConfigs | 41b903",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | c8ab40",
-        "VMESS | @PulseConfigs | 846f84"
+        "VMESS | @PulseConfigs | 846f84",
+        "VMESS | @PulseConfigs | 882e74"
       ]
     }
   ]

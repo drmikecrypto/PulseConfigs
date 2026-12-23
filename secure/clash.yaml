@@ -21,6 +21,15 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
+- name: TROJAN | @PulseConfigs | 41b903
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  network: ws
+  sni: jiangjc.pages.dev
+  udp: true
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
   server: 188.114.99.137
@@ -57,14 +66,28 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 882e74
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - TROJAN | @PulseConfigs | d94eae
   - TROJAN | @PulseConfigs | c937e9
+  - TROJAN | @PulseConfigs | 41b903
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | c8ab40
   - VMESS | @PulseConfigs | 846f84
+  - VMESS | @PulseConfigs | 882e74
 rules:
 - MATCH,PROXY
