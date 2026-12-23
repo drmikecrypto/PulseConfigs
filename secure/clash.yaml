@@ -21,15 +21,6 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
-- name: TROJAN | @PulseConfigs | 8b9821
-  type: trojan
-  server: 186.241.106.5
-  port: 443
-  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
-  network: tcp
-  sni: ''
-  udp: true
-  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
   server: 188.114.99.137
@@ -41,18 +32,6 @@ proxies:
   tls: true
   udp: true
   servername: guanwang.awsno.com
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | c8ab40
-  type: vmess
-  server: 172.64.229.21
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 846f84
   type: vmess
@@ -72,9 +51,7 @@ proxy-groups:
   proxies:
   - TROJAN | @PulseConfigs | d94eae
   - TROJAN | @PulseConfigs | c937e9
-  - TROJAN | @PulseConfigs | 8b9821
   - VMESS | @PulseConfigs | 6a1441
-  - VMESS | @PulseConfigs | c8ab40
   - VMESS | @PulseConfigs | 846f84
 rules:
 - MATCH,PROXY
