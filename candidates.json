@@ -2,7 +2,7 @@
   "candidates": [
     {
       "fingerprint": "vmess|172.67.190.164|443|6a89a215-22bf-4bd7-9642-b95b2e09583a|tls|ws||",
-      "raw": "vmess://ewogICAgImFkZCI6ICIxNzIuNjcuMTkwLjE2NCIsCiAgICAiYWlkIjogNjQsCiAgICAiaG9zdCI6ICJndWFud2FuZy5hd3Nuby5jb20iLAogICAgImlkIjogIjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9obHMvY2N0djVwaGQubTN1OCIsCiAgICAicG9ydCI6IDQ0MywKICAgICJwcyI6ICLwn4+BUkVMQVktMTcyLjY3LjE5MC4xNjQtMTE2NCIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9#VMESS%20%7C%20%40PulseConfigs%20%7C%20846f84",
+      "raw": "vmess://ewogICAgImFkZCI6ICIxNzIuNjcuMTkwLjE2NCIsCiAgICAiYWlkIjogNjQsCiAgICAiaG9zdCI6ICJndWFud2FuZy5hd3Nuby5jb20iLAogICAgImlkIjogIjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9obHMvY2N0djVwaGQubTN1OCIsCiAgICAicG9ydCI6IDQ0MywKICAgICJwcyI6ICLwn4+BUkVMQVktMTcyLjY3LjE5MC4xNjQtMTM1MyIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwKICAgICJzbmkiOiAiIgp9#VMESS%20%7C%20%40PulseConfigs%20%7C%20846f84",
       "protocol": "vmess",
       "strategy": "cdn_tls",
       "host": "172.67.190.164",
@@ -10,12 +10,21 @@
       "median_delay_ms": null
     },
     {
-      "fingerprint": "vmess|172.66.0.1|443|0cf6d970-3f1d-4aae-a989-92a8f76ae3db|tls|ws||",
-      "raw": "vmess://ewogICAgImFkZCI6ICIxNzIuNjYuMC4xIiwKICAgICJhaWQiOiAwLAogICAgImhvc3QiOiAiIiwKICAgICJpZCI6ICIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLAogICAgIm5ldCI6ICJ3cyIsCiAgICAicGF0aCI6ICIvd3MiLAogICAgInBvcnQiOiA0NDMsCiAgICAicHMiOiAi8J+PgVJFTEFZLTE3Mi42Ni4wLjEtNjEwMyIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2UsCiAgICAic25pIjogInZtZXNzLmxidzY2Ni5kcGRucy5vcmciCn0=#VMESS%20%7C%20%40PulseConfigs%20%7C%20a22bb8",
-      "protocol": "vmess",
-      "strategy": "cdn_tls",
-      "host": "172.66.0.1",
-      "port": 443,
+      "fingerprint": "shadowsocks|84.20.18.99|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.18.99:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%2097fe14",
+      "protocol": "shadowsocks",
+      "strategy": "legacy",
+      "host": "84.20.18.99",
+      "port": 19999,
+      "median_delay_ms": null
+    },
+    {
+      "fingerprint": "shadowsocks|40.27.216.18|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@40.27.216.18:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%200d6048",
+      "protocol": "shadowsocks",
+      "strategy": "legacy",
+      "host": "40.27.216.18",
+      "port": 19999,
       "median_delay_ms": null
     },
     {
@@ -28,84 +37,39 @@
       "median_delay_ms": null
     },
     {
-      "fingerprint": "shadowsocks|216.122.186.18|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.122.186.18:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%20190ece",
+      "fingerprint": "shadowsocks|176.116.32.18|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.116.32.18:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%20937e93",
       "protocol": "shadowsocks",
       "strategy": "legacy",
-      "host": "216.122.186.18",
+      "host": "176.116.32.18",
       "port": 19999,
       "median_delay_ms": null
     },
     {
-      "fingerprint": "shadowsocks|178.93.212.171|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.171:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%20f135f7",
+      "fingerprint": "shadowsocks|68.67.199.108|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.108:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%202cd9cf",
       "protocol": "shadowsocks",
       "strategy": "legacy",
-      "host": "178.93.212.171",
+      "host": "68.67.199.108",
       "port": 19999,
       "median_delay_ms": null
     },
     {
-      "fingerprint": "shadowsocks|152.233.17.98|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.17.98:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%2091cb08",
+      "fingerprint": "shadowsocks|178.93.212.18|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.18:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%20dd10f8",
       "protocol": "shadowsocks",
       "strategy": "legacy",
-      "host": "152.233.17.98",
+      "host": "178.93.212.18",
       "port": 19999,
       "median_delay_ms": null
     },
     {
-      "fingerprint": "shadowsocks|68.67.199.225|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.225:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%209b235a",
+      "fingerprint": "shadowsocks|185.122.130.18|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
+      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.122.130.18:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%204192d5",
       "protocol": "shadowsocks",
       "strategy": "legacy",
-      "host": "68.67.199.225",
+      "host": "185.122.130.18",
       "port": 19999,
-      "median_delay_ms": null
-    },
-    {
-      "fingerprint": "shadowsocks|207.210.125.36|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@207.210.125.36:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%20a6e4b4",
-      "protocol": "shadowsocks",
-      "strategy": "legacy",
-      "host": "207.210.125.36",
-      "port": 19999,
-      "median_delay_ms": null
-    },
-    {
-      "fingerprint": "shadowsocks|185.230.230.18|19999|ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=||tcp||",
-      "raw": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#SHADOWSOCKS%20%7C%20%40PulseConfigs%20%7C%209b2396",
-      "protocol": "shadowsocks",
-      "strategy": "legacy",
-      "host": "185.230.230.18",
-      "port": 19999,
-      "median_delay_ms": null
-    },
-    {
-      "fingerprint": "trojan|www.wto.org|8443|ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f|tls|ws||",
-      "raw": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?security=tls&sni=jiangjc.pages.dev&type=ws&path=/&Host=jiangjc.pages.dev#TROJAN%20%7C%20%40PulseConfigs%20%7C%2041b903",
-      "protocol": "trojan",
-      "strategy": "cdn_tls",
-      "host": "www.wto.org",
-      "port": 8443,
-      "median_delay_ms": null
-    },
-    {
-      "fingerprint": "trojan|159.69.25.32|2053|790c6741-ea40-4af2-99e5-8eaf193d8acc|tls|ws||",
-      "raw": "trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&type=ws&path=/tr/xgIpW572ghv1vWk0aW9?ed=2560&Host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#TROJAN%20%7C%20%40PulseConfigs%20%7C%2087ea08",
-      "protocol": "trojan",
-      "strategy": "cdn_tls",
-      "host": "159.69.25.32",
-      "port": 2053,
-      "median_delay_ms": null
-    },
-    {
-      "fingerprint": "vmess|104.17.77.77|8443|60441548-b68e-43b2-8191-e3b884be4b3c|tls|ws||",
-      "raw": "vmess://ewogICAgImFkZCI6ICIxMDQuMTcuNzcuNzciLAogICAgImFpZCI6IDAsCiAgICAiaG9zdCI6ICIiLAogICAgImlkIjogIjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsCiAgICAibmV0IjogIndzIiwKICAgICJwYXRoIjogIi9sTW5zWlVONC8iLAogICAgInBvcnQiOiA4NDQzLAogICAgInBzIjogIvCfj4FSRUxBWS0xMDQuMTcuNzcuNzctNjEwNCIsCiAgICAidGxzIjogInRscyIsCiAgICAidHlwZSI6ICJhdXRvIiwKICAgICJzZWN1cml0eSI6ICJhdXRvIiwKICAgICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2UsCiAgICAic25pIjogInYycmF5MS5kb3phcHAueHl6Igp9#VMESS%20%7C%20%40PulseConfigs%20%7C%20882e74",
-      "protocol": "vmess",
-      "strategy": "cdn_tls",
-      "host": "104.17.77.77",
-      "port": 8443,
       "median_delay_ms": null
     }
   ]
