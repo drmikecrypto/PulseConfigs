@@ -12,12 +12,24 @@ proxies:
   sni: hk.catxstar.com
   udp: true
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 6a1441
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: guanwang.awsno.com
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 846f84
   type: vmess
   server: 172.67.190.164
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 64
+  alterId: 0
   cipher: auto
   network: ws
   tls: true
@@ -29,6 +41,7 @@ proxy-groups:
   type: select
   proxies:
   - TROJAN | @PulseConfigs | c937e9
+  - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | 846f84
 rules:
 - MATCH,PROXY
