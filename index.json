@@ -1,28 +1,29 @@
 {
   "project": "PulseConfigs",
   "version": 2,
-  "generated_at": "2026-12-26T18:45:29Z",
+  "generated_at": "2026-12-26T22:33:29Z",
   "update_interval_minutes": 15,
   "owner_repo": "drmikecrypto/PulseConfigs",
   "counts": {
-    "all": 4854,
-    "verified": 362,
+    "all": 29750,
+    "verified": 369,
     "fast": 0,
     "secure": 3,
     "top100": 100,
     "top5": 5,
     "top5_speed": 5,
     "top5_iran": 5,
-    "reality": 329,
-    "vision": 273,
+    "reality": 2977,
+    "vision": 3122,
     "by_protocol": {
-      "shadowsocks": 2437,
-      "trojan": 425,
-      "vmess": 1469,
-      "hysteria2": 62,
-      "vless": 412,
-      "socks": 3,
-      "wireguard": 46
+      "shadowsocks": 3286,
+      "trojan": 573,
+      "vmess": 1903,
+      "hysteria2": 80,
+      "vless": 23858,
+      "socks": 10,
+      "tuic": 1,
+      "wireguard": 39
     }
   },
   "urls": {
@@ -166,6 +167,18 @@
         "path": "protocols/hysteria2_base64.txt",
         "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/hysteria2_base64.txt"
       },
+      "tuic": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/tuic.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/tuic.txt",
+        "path": "protocols/tuic.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/tuic.txt"
+      },
+      "tuic_base64": {
+        "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/tuic_base64.txt",
+        "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/tuic_base64.txt",
+        "path": "protocols/tuic_base64.txt",
+        "worker": "https://pulseconfigs-mirror.drmikecrypto.workers.dev/protocols/tuic_base64.txt"
+      },
       "wireguard": {
         "raw": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/protocols/wireguard.txt",
         "cdn": "https://cdn.jsdelivr.net/gh/drmikecrypto/PulseConfigs@main/protocols/wireguard.txt",
@@ -248,6 +261,8 @@
       "socks_base64": "protocols/socks_base64.txt",
       "hysteria2": "protocols/hysteria2.txt",
       "hysteria2_base64": "protocols/hysteria2_base64.txt",
+      "tuic": "protocols/tuic.txt",
+      "tuic_base64": "protocols/tuic_base64.txt",
       "wireguard": "protocols/wireguard.txt",
       "wireguard_base64": "protocols/wireguard_base64.txt"
     },
