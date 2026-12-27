@@ -12,18 +12,6 @@
       "tag": "block"
     },
     {
-      "type": "trojan",
-      "tag": "TROJAN | @PulseConfigs | c937e9",
-      "server": "sclass-c2.catcat321.com",
-      "server_port": 20003,
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 6a1441",
       "server": "188.114.99.137",
@@ -77,7 +65,6 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "TROJAN | @PulseConfigs | c937e9",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | 846f84"
       ]
