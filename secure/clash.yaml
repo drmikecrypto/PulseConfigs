@@ -15,6 +15,18 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 882e74
+  type: vmess
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
 - name: HYSTERIA2 | @PulseConfigs | 977571
   type: hysteria2
   server: 91.211.27.231
@@ -29,12 +41,12 @@ proxies:
   password: 21a94b87-449a-4542-8537-af5f97599d5b
   sni: hy1.kipfel.dev
   skip-cert-verify: false
-- name: HYSTERIA2 | @PulseConfigs | 51c8fe
+- name: HYSTERIA2 | @PulseConfigs | 8a0043
   type: hysteria2
-  server: 31.56.184.37
-  port: 37447
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  sni: sin.wolfrzb.com
+  server: 31.76.27.151
+  port: 48295
+  password: 5wnfo81jw35128k0
+  sni: 31.76.27.151
   skip-cert-verify: false
 - name: HYSTERIA2 | @PulseConfigs | 7ed75b
   type: hysteria2
@@ -57,6 +69,30 @@ proxies:
   password: d4ca9415f0eac7897472e1e5b86d2e96
   sni: promo.betust.net
   skip-cert-verify: false
+- name: VLESS | @PulseConfigs | 194304
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  network: tcp
+  tls: true
+  udp: true
+  flow: ''
+  client-fingerprint: chrome
+  servername: arubcheck2.footballfantasyforum.com
+- name: VLESS | @PulseConfigs | 773066
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  network: grpc
+  tls: true
+  udp: true
+  flow: ''
+  client-fingerprint: firefox
+  servername: 138-124-86-230.sslip.io
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
 - name: VMESS | @PulseConfigs | dfd257
   type: vmess
   server: 91.124.168.6
@@ -352,48 +388,48 @@ proxies:
   udp: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: REALITY | @PulseConfigs | 7024af
+- name: REALITY | @PulseConfigs | f41041
   type: vless
-  server: 151.244.213.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-- name: REALITY | @PulseConfigs | 39b92d
-  type: vless
-  server: 64.204.147.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-- name: REALITY | @PulseConfigs | f2fa00
-  type: vless
-  server: 13.141.36.136
+  server: 196.196.148.227
   port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  network: xhttp
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  network: tcp
   tls: true
   udp: true
   flow: ''
-  client-fingerprint: ios
+  client-fingerprint: firefox
   reality-opts:
-    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
-    short-id: 7b2b1a14a6e0630d
-  servername: fc82dfx.nl8.h1clayd.click
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+- name: REALITY | @PulseConfigs | 19354d
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+- name: REALITY | @PulseConfigs | d5525f
+  type: vless
+  server: 164.138.2.35
+  port: 8443
+  uuid: 5d01aab9-4daf-4d0b-b4b7-467774895419
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: 6ba85179e30d4fc2
+  servername: apple.com
 - name: REALITY | @PulseConfigs | 296edb
   type: vless
   server: 151.244.213.61
@@ -408,63 +444,34 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-- name: VLESS | @PulseConfigs | 37cfa8
+- name: REALITY | @PulseConfigs | 0f5cb7
   type: vless
-  server: piracy-android.video-streams.org
+  server: 176.12.79.55
   port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  network: ws
-  tls: true
-  udp: true
-  flow: ''
-  client-fingerprint: chrome
-  servername: piracy-android.video-streams.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: REALITY | @PulseConfigs | 8a8bcf
-  type: vless
-  server: 103.238.227.211
-  port: 21004
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
   network: tcp
   tls: true
   udp: true
-  flow: ''
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 2f34703f16523c80
-  servername: www.cloudflare.com
-- name: REALITY | @PulseConfigs | 291059
-  type: vless
-  server: 109.66.98.61
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  network: tcp
-  tls: true
-  udp: true
-  flow: ''
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-- name: REALITY | @PulseConfigs | d76186
+    public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+    short-id: a42edba9fd083572
+  servername: kz2.s812331.shop
+- name: REALITY | @PulseConfigs | 39b92d
   type: vless
-  server: 103.238.227.211
-  port: 21003
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  server: 64.204.147.25
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  flow: ''
-  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  client-fingerprint: random
   reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
-  servername: www.cloudflare.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
 - name: REALITY | @PulseConfigs | 50cde7
   type: vless
   server: 151.244.213.52
@@ -479,20 +486,6 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-- name: REALITY | @PulseConfigs | 3b5e68
-  type: vless
-  server: 195.123.217.226
-  port: 443
-  uuid: 6688df19-344d-43a4-a88e-74818287e3d2
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg
-    short-id: fbdbf5ffcf9db4f5
-  servername: www.ubuntu.com
 - name: REALITY | @PulseConfigs | deae94
   type: vless
   server: 179.253.160.51
@@ -507,35 +500,45 @@ proxies:
     public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
     short-id: d81829213f791f06
   servername: nl20.zelviroi.org
-- name: VLESS | @PulseConfigs | f8ed3b
+- name: REALITY | @PulseConfigs | 2fed60
   type: vless
-  server: aws12-4383.ir-learn.com
-  port: 443
-  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
-  network: ws
-  tls: true
-  udp: true
-  flow: ''
-  client-fingerprint: chrome
-  servername: aws12-4383.ir-learn.com
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
-    headers:
-      Host: aws12-4383.ir-learn.com
-- name: REALITY | @PulseConfigs | 4975cb
-  type: vless
-  server: 103.106.229.177
-  port: 21003
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+  server: 95.177.109.35
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   network: tcp
   tls: true
   udp: true
-  flow: ''
+  flow: xtls-rprx-vision
   client-fingerprint: chrome
   reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
-  servername: www.cloudflare.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+- name: REALITY | @PulseConfigs | 1b31ea
+  type: vless
+  server: 155.94.135.176
+  port: 443
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  network: tcp
+  tls: true
+  udp: true
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: 99b8d353e73e0b27
+  servername: www.blokker.nl
+- name: VLESS | @PulseConfigs | 47d69e
+  type: vless
+  server: 185.103.164.69
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  network: xhttp
+  tls: true
+  udp: true
+  flow: ''
+  client-fingerprint: chrome
+  servername: ch3.skskks.top
 - name: HYSTERIA2 | @PulseConfigs | 4a2b81
   type: hysteria2
   server: 147.45.149.88
@@ -561,17 +564,29 @@ proxies:
   sni: faithful-lemming.otter826.click
   udp: true
   skip-cert-verify: false
+- name: TROJAN | @PulseConfigs | 0d06c1
+  type: trojan
+  server: 107.174.218.92
+  port: 8443
+  password: dHv013vydkcElOjBP24jhj
+  network: tcp
+  sni: 107.174.218.92
+  udp: true
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
   - VMESS | @PulseConfigs | 846f84
+  - VMESS | @PulseConfigs | 882e74
   - HYSTERIA2 | @PulseConfigs | 977571
   - HYSTERIA2 | @PulseConfigs | d48ac0
-  - HYSTERIA2 | @PulseConfigs | 51c8fe
+  - HYSTERIA2 | @PulseConfigs | 8a0043
   - HYSTERIA2 | @PulseConfigs | 7ed75b
   - HYSTERIA2 | @PulseConfigs | 7013bf
   - HYSTERIA2 | @PulseConfigs | d9fc42
+  - VLESS | @PulseConfigs | 194304
+  - VLESS | @PulseConfigs | 773066
   - VMESS | @PulseConfigs | dfd257
   - VMESS | @PulseConfigs | 5f7107
   - VMESS | @PulseConfigs | 955dc6
@@ -597,21 +612,20 @@ proxy-groups:
   - VMESS | @PulseConfigs | 2e067a
   - VMESS | @PulseConfigs | 73b6cf
   - VMESS | @PulseConfigs | 92950e
-  - REALITY | @PulseConfigs | 7024af
-  - REALITY | @PulseConfigs | 39b92d
-  - REALITY | @PulseConfigs | f2fa00
+  - REALITY | @PulseConfigs | f41041
+  - REALITY | @PulseConfigs | 19354d
+  - REALITY | @PulseConfigs | d5525f
   - REALITY | @PulseConfigs | 296edb
-  - VLESS | @PulseConfigs | 37cfa8
-  - REALITY | @PulseConfigs | 8a8bcf
-  - REALITY | @PulseConfigs | 291059
-  - REALITY | @PulseConfigs | d76186
+  - REALITY | @PulseConfigs | 0f5cb7
+  - REALITY | @PulseConfigs | 39b92d
   - REALITY | @PulseConfigs | 50cde7
-  - REALITY | @PulseConfigs | 3b5e68
   - REALITY | @PulseConfigs | deae94
-  - VLESS | @PulseConfigs | f8ed3b
-  - REALITY | @PulseConfigs | 4975cb
+  - REALITY | @PulseConfigs | 2fed60
+  - REALITY | @PulseConfigs | 1b31ea
+  - VLESS | @PulseConfigs | 47d69e
   - HYSTERIA2 | @PulseConfigs | 4a2b81
   - TROJAN | @PulseConfigs | 983705
   - TROJAN | @PulseConfigs | 84a2e1
+  - TROJAN | @PulseConfigs | 0d06c1
 rules:
 - MATCH,PROXY
