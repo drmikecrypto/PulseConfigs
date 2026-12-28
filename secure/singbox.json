@@ -13,6 +13,31 @@
     },
     {
       "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | c6f958",
+      "server": "89.44.193.52",
+      "server_port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "zhongya.glnyhlgc.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/7788/secret",
+        "headers": {
+          "Host": "zhongya.glnyhlgc.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 6a1441",
       "server": "188.114.99.137",
       "server_port": 443,
@@ -58,6 +83,23 @@
         "path": "/hls/cctv5phd.m3u8",
         "headers": {
           "Host": "guanwang.awsno.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "VLESS | @PulseConfigs | 194304",
+      "server": "arubcheck2.footballfantasyforum.com",
+      "server_port": 8443,
+      "uuid": "01446051-b2fc-4f3d-a85c-7c211e6d5da9",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "arubcheck2.footballfantasyforum.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -264,23 +306,6 @@
     },
     {
       "type": "vless",
-      "tag": "VLESS | @PulseConfigs | fa66a9",
-      "server": "v5p.sabermusic.ir",
-      "server_port": 443,
-      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "v5p.sabermusic.ir",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "VISION | @PulseConfigs | 16d05e",
       "server": "sw3.abyssguard.online",
       "server_port": 8443,
@@ -316,20 +341,121 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 537b2e",
-      "server": "64.204.147.134",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "type": "vless",
+      "tag": "VLESS | @PulseConfigs | 3dc295",
+      "server": "anecdotal-part.video-streams.org",
+      "server_port": 443,
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "anecdotal-part.video-streams.org",
         "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "anecdotal-part.video-streams.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "VLESS | @PulseConfigs | 37cfa8",
+      "server": "piracy-android.video-streams.org",
+      "server_port": 443,
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "piracy-android.video-streams.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "piracy-android.video-streams.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "VLESS | @PulseConfigs | 039de5",
+      "server": "guessable-turnpikes.cdn-content.com",
+      "server_port": 443,
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "guessable-turnpikes.cdn-content.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "guessable-turnpikes.cdn-content.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "VLESS | @PulseConfigs | abaf73",
+      "server": "sparkling-gadabout.quick-cdn.net",
+      "server_port": 443,
+      "uuid": "d2285863-72f2-4ba5-8046-21f5066877ab",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "sparkling-gadabout.quick-cdn.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "sparkling-gadabout.quick-cdn.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "REALITY | @PulseConfigs | e82efc",
+      "server": "31.58.46.81",
+      "server_port": 8443,
+      "uuid": "61256f14-a0a7-5bbe-864d-af285fb94799",
+      "packet_encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lsm.lv",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xs_cgkZ8npeVh9BcygN5ubWVbJreqg5kq0qftxNXcn0",
+          "short_id": "2213b3d6"
         }
       }
     },
@@ -371,6 +497,32 @@
     },
     {
       "type": "vless",
+      "tag": "REALITY | @PulseConfigs | 05d5ef",
+      "server": "185.103.164.69",
+      "server_port": 8443,
+      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch3.skskks.top",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY",
+          "short_id": "81628ceb"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
+      }
+    },
+    {
+      "type": "vless",
       "tag": "REALITY | @PulseConfigs | d673e0",
       "server": "193.148.253.75",
       "server_port": 443,
@@ -405,6 +557,18 @@
     },
     {
       "type": "hysteria2",
+      "tag": "HYSTERIA2 | @PulseConfigs | 772424",
+      "server": "31.76.27.151",
+      "server_port": 48295,
+      "password": "5wnfo81jw35128k0",
+      "tls": {
+        "enabled": true,
+        "server_name": "31.76.27.151",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
       "tag": "HYSTERIA2 | @PulseConfigs | 4a2b81",
       "server": "147.45.149.88",
       "server_port": 8443,
@@ -419,8 +583,10 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
+        "VMESS | @PulseConfigs | c6f958",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | 846f84",
+        "VLESS | @PulseConfigs | 194304",
         "VLESS | @PulseConfigs | 773066",
         "VMESS | @PulseConfigs | 2cd226",
         "VMESS | @PulseConfigs | a9ead6",
@@ -432,14 +598,19 @@
         "VMESS | @PulseConfigs | 95653d",
         "VMESS | @PulseConfigs | 7cf88a",
         "VMESS | @PulseConfigs | 27b58e",
-        "VLESS | @PulseConfigs | fa66a9",
         "VISION | @PulseConfigs | 16d05e",
         "VMESS | @PulseConfigs | b8a969",
-        "VMESS | @PulseConfigs | 537b2e",
+        "VLESS | @PulseConfigs | 3dc295",
+        "VLESS | @PulseConfigs | 37cfa8",
+        "VLESS | @PulseConfigs | 039de5",
+        "VLESS | @PulseConfigs | abaf73",
+        "REALITY | @PulseConfigs | e82efc",
         "REALITY | @PulseConfigs | deae94",
         "REALITY | @PulseConfigs | 9ae62f",
+        "REALITY | @PulseConfigs | 05d5ef",
         "REALITY | @PulseConfigs | d673e0",
         "HYSTERIA2 | @PulseConfigs | 5a238f",
+        "HYSTERIA2 | @PulseConfigs | 772424",
         "HYSTERIA2 | @PulseConfigs | 4a2b81"
       ]
     }
