@@ -12,15 +12,28 @@
       "tag": "block"
     },
     {
-      "type": "trojan",
-      "tag": "TROJAN | @PulseConfigs | 87ea08",
-      "server": "159.69.25.32",
-      "server_port": 2053,
-      "password": "790c6741-ea40-4af2-99e5-8eaf193d8acc",
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | 2a5c76",
+      "server": "172.64.155.209",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id",
-        "insecure": false
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
       }
     },
     {
@@ -77,7 +90,7 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "TROJAN | @PulseConfigs | 87ea08",
+        "VMESS | @PulseConfigs | 2a5c76",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | 846f84"
       ]

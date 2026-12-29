@@ -3,14 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: TROJAN | @PulseConfigs | 87ea08
-  type: trojan
-  server: 159.69.25.32
-  port: 2053
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+- name: VMESS | @PulseConfigs | 2a5c76
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   network: ws
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  tls: true
   udp: true
+  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 6a1441
   type: vmess
@@ -40,7 +43,7 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - TROJAN | @PulseConfigs | 87ea08
+  - VMESS | @PulseConfigs | 2a5c76
   - VMESS | @PulseConfigs | 6a1441
   - VMESS | @PulseConfigs | 846f84
 rules:
