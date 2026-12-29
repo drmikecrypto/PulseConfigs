@@ -13,31 +13,6 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | 2a5c76",
-      "server": "172.64.155.209",
-      "server_port": 8443,
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/lMnsZUN4/",
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 6a1441",
       "server": "188.114.99.137",
       "server_port": 443,
@@ -90,7 +65,6 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "VMESS | @PulseConfigs | 2a5c76",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | 846f84"
       ]
