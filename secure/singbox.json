@@ -13,31 +13,6 @@
     },
     {
       "type": "vmess",
-      "tag": "VMESS | @PulseConfigs | c6f958",
-      "server": "89.44.193.52",
-      "server_port": 443,
-      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "zhongya.glnyhlgc.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/7788/secret",
-        "headers": {
-          "Host": "zhongya.glnyhlgc.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "VMESS | @PulseConfigs | 2a5c76",
       "server": "172.64.155.209",
       "server_port": 8443,
@@ -58,6 +33,56 @@
         "path": "/lMnsZUN4/",
         "headers": {
           "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | be37e5",
+      "server": "172.64.80.1",
+      "server_port": 8443,
+      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "v2ray1.dozapp.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/lMnsZUN4/",
+        "headers": {
+          "Host": "v2ray1.dozapp.xyz"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "VMESS | @PulseConfigs | b29cda",
+      "server": "cf.0sm.com",
+      "server_port": 443,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
@@ -115,8 +140,9 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "VMESS | @PulseConfigs | c6f958",
         "VMESS | @PulseConfigs | 2a5c76",
+        "VMESS | @PulseConfigs | be37e5",
+        "VMESS | @PulseConfigs | b29cda",
         "VMESS | @PulseConfigs | 6a1441",
         "VMESS | @PulseConfigs | 846f84"
       ]
