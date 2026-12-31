@@ -584,6 +584,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
+- name: SHADOWSOCKS | @PulseConfigs | da278d
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
 - name: SHADOWSOCKS | @PulseConfigs | 37a55b
   type: ss
   server: 82.38.31.203
@@ -1339,6 +1346,13 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: SHADOWSOCKS | @PulseConfigs | 3a8ebb
+  type: ss
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
   udp: true
 - name: SHADOWSOCKS | @PulseConfigs | eefbf5
   type: ss
@@ -2110,6 +2124,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: SHADOWSOCKS | @PulseConfigs | 126465
+  type: ss
+  server: 38.109.228.210
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: SHADOWSOCKS | @PulseConfigs | 42d9e8
   type: ss
   server: 64.204.147.36
@@ -2145,6 +2166,13 @@ proxies:
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
+- name: SHADOWSOCKS | @PulseConfigs | c3e842
+  type: ss
+  server: 91.201.65.122
+  port: 9039
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+  udp: true
 - name: SHADOWSOCKS | @PulseConfigs | 7ec074
   type: ss
   server: 91.201.65.122
@@ -2158,13 +2186,6 @@ proxies:
   port: 9059
   cipher: aes-256-cfb
   password: 9XwYyZsK8SNzQDtY
-  udp: true
-- name: SHADOWSOCKS | @PulseConfigs | f91438
-  type: ss
-  server: 91.201.65.122
-  port: 9053
-  cipher: aes-256-cfb
-  password: SBM7R883jBmnqe6C
   udp: true
 - name: SHADOWSOCKS | @PulseConfigs | 0a8586
   type: ss
@@ -2234,6 +2255,25 @@ proxies:
   udp: true
   servername: ''
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | e05f6f
+  type: vmess
+  server: 8.211.163.140
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: realname.chinatelecomhk.com
+  skip-cert-verify: false
+- name: SHADOWSOCKS | @PulseConfigs | 442991
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
 - name: SHADOWSOCKS | @PulseConfigs | 995311
   type: ss
   server: 193.29.139.223
@@ -2261,6 +2301,13 @@ proxies:
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: SHADOWSOCKS | @PulseConfigs | 7315b6
+  type: ss
+  server: 103.149.182.158
+  port: 8388
+  cipher: chacha20-ietf
+  password: asd123456
   udp: true
 - name: SHADOWSOCKS | @PulseConfigs | 4dd187
   type: ss
@@ -2394,6 +2441,7 @@ proxy-groups:
   - SHADOWSOCKS | @PulseConfigs | 12947f
   - SHADOWSOCKS | @PulseConfigs | bd6d50
   - SHADOWSOCKS | @PulseConfigs | 2d35f5
+  - SHADOWSOCKS | @PulseConfigs | da278d
   - SHADOWSOCKS | @PulseConfigs | 37a55b
   - SHADOWSOCKS | @PulseConfigs | 4e857c
   - SHADOWSOCKS | @PulseConfigs | dce06d
@@ -2502,6 +2550,7 @@ proxy-groups:
   - SHADOWSOCKS | @PulseConfigs | 906f0e
   - SHADOWSOCKS | @PulseConfigs | ba105a
   - SHADOWSOCKS | @PulseConfigs | e7eb9a
+  - SHADOWSOCKS | @PulseConfigs | 3a8ebb
   - SHADOWSOCKS | @PulseConfigs | eefbf5
   - SHADOWSOCKS | @PulseConfigs | e6d39a
   - SHADOWSOCKS | @PulseConfigs | 0c2288
@@ -2612,14 +2661,15 @@ proxy-groups:
   - SHADOWSOCKS | @PulseConfigs | 9a97e9
   - SHADOWSOCKS | @PulseConfigs | 600f36
   - SHADOWSOCKS | @PulseConfigs | ce2597
+  - SHADOWSOCKS | @PulseConfigs | 126465
   - SHADOWSOCKS | @PulseConfigs | 42d9e8
   - SHADOWSOCKS | @PulseConfigs | 1071a9
   - SHADOWSOCKS | @PulseConfigs | 781bfb
   - SHADOWSOCKS | @PulseConfigs | 8c9a5c
   - SHADOWSOCKS | @PulseConfigs | e085bd
+  - SHADOWSOCKS | @PulseConfigs | c3e842
   - SHADOWSOCKS | @PulseConfigs | 7ec074
   - SHADOWSOCKS | @PulseConfigs | 95c0d1
-  - SHADOWSOCKS | @PulseConfigs | f91438
   - SHADOWSOCKS | @PulseConfigs | 0a8586
   - SHADOWSOCKS | @PulseConfigs | ce6c47
   - SHADOWSOCKS | @PulseConfigs | 2afa1c
@@ -2629,10 +2679,13 @@ proxy-groups:
   - SHADOWSOCKS | @PulseConfigs | eac99e
   - SHADOWSOCKS | @PulseConfigs | 5c60b2
   - VMESS | @PulseConfigs | b45faf
+  - VMESS | @PulseConfigs | e05f6f
+  - SHADOWSOCKS | @PulseConfigs | 442991
   - SHADOWSOCKS | @PulseConfigs | 995311
   - SHADOWSOCKS | @PulseConfigs | 70d645
   - SHADOWSOCKS | @PulseConfigs | ca9216
   - SHADOWSOCKS | @PulseConfigs | 3e248d
+  - SHADOWSOCKS | @PulseConfigs | 7315b6
   - SHADOWSOCKS | @PulseConfigs | 4dd187
   - SHADOWSOCKS | @PulseConfigs | 97a595
   - VMESS | @PulseConfigs | 6a1441
