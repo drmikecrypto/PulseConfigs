@@ -3,17 +3,26 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: VMESS | @PulseConfigs | 716822
+- name: TROJAN | @PulseConfigs | 80a746
+  type: trojan
+  server: 216.167.38.175
+  port: 443
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  network: tcp
+  sni: 216-167-38-175.sslip.io
+  udp: true
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | 275670
   type: vmess
-  server: 172.64.147.239
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 172.67.156.116
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   network: ws
   tls: true
   udp: true
-  servername: v2ray1.dozapp.xyz
+  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 239e00
   type: vmess
@@ -27,6 +36,15 @@ proxies:
   udp: true
   servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
+- name: TROJAN | @PulseConfigs | 41b903
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  network: ws
+  sni: jiangjc.pages.dev
+  udp: true
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 11d785
   type: vmess
   server: guanwang.awsno.com
@@ -38,18 +56,6 @@ proxies:
   tls: true
   udp: true
   servername: guanwang.awsno.com
-  skip-cert-verify: false
-- name: VMESS | @PulseConfigs | 2a5c76
-  type: vmess
-  server: 172.64.155.209
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: true
-  udp: true
-  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 846f84
   type: vmess
@@ -75,6 +81,30 @@ proxies:
   udp: true
   servername: guanwang.awsno.com
   skip-cert-verify: false
+- name: VMESS | @PulseConfigs | c8ab40
+  type: vmess
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+- name: VMESS | @PulseConfigs | a22bb8
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: true
+  udp: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
 - name: VMESS | @PulseConfigs | 882e74
   type: vmess
   server: 104.17.77.77
@@ -91,12 +121,15 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - VMESS | @PulseConfigs | 716822
+  - TROJAN | @PulseConfigs | 80a746
+  - VMESS | @PulseConfigs | 275670
   - VMESS | @PulseConfigs | 239e00
+  - TROJAN | @PulseConfigs | 41b903
   - VMESS | @PulseConfigs | 11d785
-  - VMESS | @PulseConfigs | 2a5c76
   - VMESS | @PulseConfigs | 846f84
   - VMESS | @PulseConfigs | 6a1441
+  - VMESS | @PulseConfigs | c8ab40
+  - VMESS | @PulseConfigs | a22bb8
   - VMESS | @PulseConfigs | 882e74
 rules:
 - MATCH,PROXY
